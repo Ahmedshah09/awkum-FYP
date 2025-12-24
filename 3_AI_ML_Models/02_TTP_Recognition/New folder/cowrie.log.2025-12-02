@@ -1,0 +1,1564 @@
+2025-12-02T14:54:00.588233Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T14:54:00.971428Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T14:54:00.971460Z [-] Twisted Version 25.5.0
+2025-12-02T14:54:00.971468Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T14:54:00.971474Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T14:54:00.976119Z [-] Loaded output engine: jsonlog
+2025-12-02T14:54:00.979037Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T14:54:00.979122Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T14:54:00.988688Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T14:54:00.990283Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f0c14fdd810>
+2025-12-02T14:54:01.052644Z [-] Ready to accept SSH connections
+2025-12-02T14:54:13.989496Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 100.64.242.77:43848 (100.113.245.10:2222) [session: 370376fec43c]
+2025-12-02T14:54:13.991659Z [HoneyPotSSHTransport,0,100.64.242.77] Remote SSH version: SSH-2.0-OpenSSH_10.0p2 Debian-5
+2025-12-02T14:54:13.998040Z [HoneyPotSSHTransport,0,100.64.242.77] SSH client hassh fingerprint: eeca2460550b9ded084ecf2f70a75356
+2025-12-02T14:54:13.998727Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2025-12-02T14:54:13.998800Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T14:54:13.998834Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T14:54:24.413136Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2025-12-02T14:54:24.413925Z [HoneyPotSSHTransport,0,100.64.242.77] Connection lost after 10.4 seconds
+2025-12-02T14:54:27.805850Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 100.64.242.77:47382 (100.113.245.10:2222) [session: 798e44777e89]
+2025-12-02T14:54:27.806945Z [HoneyPotSSHTransport,1,100.64.242.77] Remote SSH version: SSH-2.0-OpenSSH_10.0p2 Debian-5
+2025-12-02T14:54:27.810000Z [HoneyPotSSHTransport,1,100.64.242.77] SSH client hassh fingerprint: eeca2460550b9ded084ecf2f70a75356
+2025-12-02T14:54:27.811363Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2025-12-02T14:54:27.811459Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T14:54:27.811529Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T14:54:29.196301Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] NEW KEYS
+2025-12-02T14:54:29.208705Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-userauth'
+2025-12-02T14:54:29.212613Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'none'
+2025-12-02T14:54:34.439871Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T14:54:34.440222Z [HoneyPotSSHTransport,1,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T14:54:34.440560Z [HoneyPotSSHTransport,1,100.64.242.77] login attempt [b'cowrie'/b'12345'] failed
+2025-12-02T14:54:35.642899Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T14:54:35.643170Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T14:54:42.014044Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T14:54:42.014384Z [HoneyPotSSHTransport,1,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T14:54:42.014484Z [HoneyPotSSHTransport,1,100.64.242.77] login attempt [b'cowrie'/b'admin'] failed
+2025-12-02T14:54:43.054163Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T14:54:43.054374Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T14:54:54.637122Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T14:54:54.637439Z [HoneyPotSSHTransport,1,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T14:54:54.637567Z [HoneyPotSSHTransport,1,100.64.242.77] login attempt [b'cowrie'/b'12345'] failed
+2025-12-02T14:54:55.639683Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T14:54:55.639986Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T14:54:55.646423Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2025-12-02T14:54:55.646653Z [HoneyPotSSHTransport,1,100.64.242.77] Connection lost after 27.8 seconds
+2025-12-02T14:55:03.777455Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 100.64.242.77:56022 (100.113.245.10:2222) [session: 693886e4389e]
+2025-12-02T14:55:03.778541Z [HoneyPotSSHTransport,2,100.64.242.77] Remote SSH version: SSH-2.0-OpenSSH_10.0p2 Debian-5
+2025-12-02T14:55:03.784889Z [HoneyPotSSHTransport,2,100.64.242.77] SSH client hassh fingerprint: eeca2460550b9ded084ecf2f70a75356
+2025-12-02T14:55:03.787306Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2025-12-02T14:55:03.787427Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T14:55:03.787495Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T14:55:03.804842Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] NEW KEYS
+2025-12-02T14:55:03.807793Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-userauth'
+2025-12-02T14:55:03.810310Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'none'
+2025-12-02T14:55:17.076208Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T14:55:17.077127Z [HoneyPotSSHTransport,2,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T14:55:17.077310Z [HoneyPotSSHTransport,2,100.64.242.77] login attempt [b'cowrie'/b'cowrie'] failed
+2025-12-02T14:55:18.090661Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T14:55:18.090832Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T14:55:25.974287Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T14:55:25.974706Z [HoneyPotSSHTransport,2,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T14:55:25.974859Z [HoneyPotSSHTransport,2,100.64.242.77] login attempt [b'cowrie'/b'123456'] failed
+2025-12-02T14:55:26.981132Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T14:55:26.981297Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T14:56:15.545660Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T14:56:15.545982Z [HoneyPotSSHTransport,2,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T14:56:15.546110Z [HoneyPotSSHTransport,2,100.64.242.77] login attempt [b'cowrie'/b''] failed
+2025-12-02T14:56:16.555408Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T14:56:16.557364Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T14:56:16.562453Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2025-12-02T14:56:16.562668Z [HoneyPotSSHTransport,2,100.64.242.77] Connection lost after 72.8 seconds
+2025-12-02T14:56:25.106716Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 100.64.242.77:36908 (100.113.245.10:2222) [session: fdc1e55e728e]
+2025-12-02T14:56:25.107592Z [HoneyPotSSHTransport,3,100.64.242.77] Remote SSH version: SSH-2.0-OpenSSH_10.0p2 Debian-5
+2025-12-02T14:56:25.110756Z [HoneyPotSSHTransport,3,100.64.242.77] SSH client hassh fingerprint: eeca2460550b9ded084ecf2f70a75356
+2025-12-02T14:56:25.115243Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2025-12-02T14:56:25.115325Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T14:56:25.115387Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T14:56:46.630892Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] NEW KEYS
+2025-12-02T14:56:46.640709Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-userauth'
+2025-12-02T14:56:46.648470Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'none'
+2025-12-02T14:57:46.447520Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T14:57:46.454193Z [HoneyPotSSHTransport,3,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T14:57:46.454461Z [HoneyPotSSHTransport,3,100.64.242.77] login attempt [b'cowrie'/b''] failed
+2025-12-02T14:57:47.466264Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T14:57:47.466492Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T14:58:06.285733Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T14:58:06.285990Z [HoneyPotSSHTransport,3,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T14:58:06.286086Z [HoneyPotSSHTransport,3,100.64.242.77] login attempt [b'cowrie'/b'admin'] failed
+2025-12-02T14:58:07.290502Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T14:58:07.290677Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T14:58:10.889983Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T14:58:10.890386Z [HoneyPotSSHTransport,3,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T14:58:10.890575Z [HoneyPotSSHTransport,3,100.64.242.77] login attempt [b'cowrie'/b'root'] failed
+2025-12-02T14:58:11.892679Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T14:58:11.892887Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T14:58:11.897199Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2025-12-02T14:58:11.897570Z [HoneyPotSSHTransport,3,100.64.242.77] Connection lost after 106.8 seconds
+2025-12-02T15:04:08.729427Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 100.64.242.77:54276 (100.113.245.10:2222) [session: fd673e272012]
+2025-12-02T15:04:08.731978Z [HoneyPotSSHTransport,4,100.64.242.77] Remote SSH version: SSH-2.0-OpenSSH_10.0p2 Debian-5
+2025-12-02T15:04:08.736389Z [HoneyPotSSHTransport,4,100.64.242.77] SSH client hassh fingerprint: eeca2460550b9ded084ecf2f70a75356
+2025-12-02T15:04:08.737756Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2025-12-02T15:04:08.737838Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T15:04:08.737872Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T15:04:08.744093Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] NEW KEYS
+2025-12-02T15:04:08.747750Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-userauth'
+2025-12-02T15:04:08.750925Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'none'
+2025-12-02T15:04:15.952566Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T15:04:15.953300Z [HoneyPotSSHTransport,4,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T15:04:15.953544Z [HoneyPotSSHTransport,4,100.64.242.77] login attempt [b'cowrie'/b'password'] failed
+2025-12-02T15:04:16.960527Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T15:04:16.960701Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T15:04:27.605888Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T15:04:27.606529Z [HoneyPotSSHTransport,4,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T15:04:27.606682Z [HoneyPotSSHTransport,4,100.64.242.77] login attempt [b'cowrie'/b'pi'] failed
+2025-12-02T15:04:28.613367Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T15:04:28.613837Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T15:04:32.593783Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T15:04:32.594594Z [HoneyPotSSHTransport,4,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T15:04:32.595689Z [HoneyPotSSHTransport,4,100.64.242.77] login attempt [b'cowrie'/b'raspberry'] failed
+2025-12-02T15:04:33.606485Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T15:04:33.606689Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T15:04:33.615567Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2025-12-02T15:04:33.615813Z [HoneyPotSSHTransport,4,100.64.242.77] Connection lost after 24.9 seconds
+2025-12-02T15:10:26.598020Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:10:26.599054Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:10:26.599286Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f0c14fdd810>
+2025-12-02T15:10:26.599523Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:10:26.599846Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:20:41.331211Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:20:41.443340Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:20:41.443365Z [-] Twisted Version 25.5.0
+2025-12-02T15:20:41.443372Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:20:41.443378Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:20:41.444183Z [-] Loaded output engine: jsonlog
+2025-12-02T15:20:41.444979Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:20:41.445049Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:20:41.449604Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:20:41.450558Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7ff37b7353f0>
+2025-12-02T15:20:41.505137Z [-] Ready to accept SSH connections
+2025-12-02T15:20:46.922732Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:20:47.033274Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:20:47.033309Z [-] Twisted Version 25.5.0
+2025-12-02T15:20:47.033323Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:20:47.033335Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:20:47.034453Z [-] Loaded output engine: jsonlog
+2025-12-02T15:20:47.035933Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:20:47.036053Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:20:47.040217Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:20:47.040672Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f54c98093f0>
+2025-12-02T15:20:47.101422Z [-] Ready to accept SSH connections
+2025-12-02T15:20:47.106766Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:20:47.107065Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:20:47.107165Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f54c98093f0>
+2025-12-02T15:20:47.107266Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:20:47.107409Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:20:52.562358Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:20:52.713279Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:20:52.713308Z [-] Twisted Version 25.5.0
+2025-12-02T15:20:52.713316Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:20:52.713321Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:20:52.714303Z [-] Loaded output engine: jsonlog
+2025-12-02T15:20:52.715904Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:20:52.716066Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:20:52.724895Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:20:52.727742Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f8232d953f0>
+2025-12-02T15:20:52.797559Z [-] Ready to accept SSH connections
+2025-12-02T15:20:58.235623Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:20:58.402978Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:20:58.403013Z [-] Twisted Version 25.5.0
+2025-12-02T15:20:58.403027Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:20:58.403039Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:20:58.404109Z [-] Loaded output engine: jsonlog
+2025-12-02T15:20:58.405866Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:20:58.406026Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:20:58.411580Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:20:58.412239Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fa73966d3f0>
+2025-12-02T15:20:58.481461Z [-] Ready to accept SSH connections
+2025-12-02T15:21:03.992278Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:21:04.117480Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:21:04.117521Z [-] Twisted Version 25.5.0
+2025-12-02T15:21:04.117529Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:21:04.117535Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:21:04.118191Z [-] Loaded output engine: jsonlog
+2025-12-02T15:21:04.119455Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:21:04.119540Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:21:04.125453Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:21:04.125921Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f42139553f0>
+2025-12-02T15:21:04.173196Z [-] Ready to accept SSH connections
+2025-12-02T15:21:09.765305Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:21:09.875694Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:21:09.875721Z [-] Twisted Version 25.5.0
+2025-12-02T15:21:09.875728Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:21:09.875733Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:21:09.876399Z [-] Loaded output engine: jsonlog
+2025-12-02T15:21:09.877242Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:21:09.877311Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:21:09.883869Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:21:09.884729Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fa6914ad3f0>
+2025-12-02T15:21:09.930242Z [-] Ready to accept SSH connections
+2025-12-02T15:21:15.537241Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:21:15.667773Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:21:15.667799Z [-] Twisted Version 25.5.0
+2025-12-02T15:21:15.667807Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:21:15.667812Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:21:15.668387Z [-] Loaded output engine: jsonlog
+2025-12-02T15:21:15.669193Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:21:15.669266Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:21:15.675030Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:21:15.675495Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7faba0fdd3f0>
+2025-12-02T15:21:15.724157Z [-] Ready to accept SSH connections
+2025-12-02T15:21:15.726631Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:21:15.727079Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:21:15.727189Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7faba0fdd3f0>
+2025-12-02T15:21:15.727293Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:21:15.727409Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:21:21.581602Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:21:21.716643Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:21:21.716678Z [-] Twisted Version 25.5.0
+2025-12-02T15:21:21.716692Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:21:21.716705Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:21:21.718132Z [-] Loaded output engine: jsonlog
+2025-12-02T15:21:21.719404Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:21:21.719489Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:21:21.726081Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:21:21.728615Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fddb4ccd3f0>
+2025-12-02T15:21:21.791909Z [-] Ready to accept SSH connections
+2025-12-02T15:21:27.501665Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:21:27.599413Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:21:27.599440Z [-] Twisted Version 25.5.0
+2025-12-02T15:21:27.599448Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:21:27.599453Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:21:27.600081Z [-] Loaded output engine: jsonlog
+2025-12-02T15:21:27.600855Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:21:27.600930Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:21:27.605346Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:21:27.606007Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f1a372693f0>
+2025-12-02T15:21:27.646875Z [-] Ready to accept SSH connections
+2025-12-02T15:21:33.106349Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:21:33.212209Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:21:33.212237Z [-] Twisted Version 25.5.0
+2025-12-02T15:21:33.212245Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:21:33.212250Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:21:33.212893Z [-] Loaded output engine: jsonlog
+2025-12-02T15:21:33.214587Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:21:33.214666Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:21:33.218662Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:21:33.219298Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f77bb7593f0>
+2025-12-02T15:21:33.261080Z [-] Ready to accept SSH connections
+2025-12-02T15:21:38.294890Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:21:38.395954Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:21:38.395983Z [-] Twisted Version 25.5.0
+2025-12-02T15:21:38.395992Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:21:38.395997Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:21:38.396959Z [-] Loaded output engine: jsonlog
+2025-12-02T15:21:38.397953Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:21:38.398037Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:21:38.402620Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:21:38.403117Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f186edb9810>
+2025-12-02T15:21:38.446421Z [-] Ready to accept SSH connections
+2025-12-02T15:24:03.745520Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:24:03.746379Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:24:03.746629Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f186edb9810>
+2025-12-02T15:24:03.746854Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:24:03.747180Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:24:08.159994Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:08.261350Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:08.261377Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:08.261384Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:08.261389Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:08.261992Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:08.262707Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:08.262777Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:08.268250Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:08.268775Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f36d62213f0>
+2025-12-02T15:24:08.310029Z [-] Ready to accept SSH connections
+2025-12-02T15:24:13.683596Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:13.794872Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:13.794900Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:13.794909Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:13.794914Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:13.795600Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:13.796524Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:13.796620Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:13.801061Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:13.801554Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fecfe7513f0>
+2025-12-02T15:24:13.847574Z [-] Ready to accept SSH connections
+2025-12-02T15:24:13.849694Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:24:13.850007Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:24:13.850110Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fecfe7513f0>
+2025-12-02T15:24:13.850226Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:24:13.850349Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:24:19.234198Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:19.336771Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:19.336799Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:19.336807Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:19.336812Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:19.337440Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:19.338257Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:19.338337Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:19.346163Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:19.346713Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fe947fe13f0>
+2025-12-02T15:24:19.395966Z [-] Ready to accept SSH connections
+2025-12-02T15:24:19.398288Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:24:19.398589Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:24:19.398692Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fe947fe13f0>
+2025-12-02T15:24:19.398798Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:24:19.398918Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:24:24.747284Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:24.868983Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:24.869014Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:24.869022Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:24.869028Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:24.869732Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:24.870509Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:24.870621Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:24.876282Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:24.877140Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f8536aed3f0>
+2025-12-02T15:24:24.934464Z [-] Ready to accept SSH connections
+2025-12-02T15:24:24.939426Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:24:24.940233Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:24:24.940407Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f8536aed3f0>
+2025-12-02T15:24:24.940544Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:24:24.940686Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:24:30.564710Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:30.734395Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:30.734429Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:30.734443Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:30.734455Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:30.735466Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:30.737048Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:30.737182Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:30.742716Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:30.743435Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f6e1f3053f0>
+2025-12-02T15:24:30.796813Z [-] Ready to accept SSH connections
+2025-12-02T15:24:36.203879Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:36.330519Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:36.330546Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:36.330553Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:36.330558Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:36.331181Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:36.331964Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:36.332035Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:36.338710Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:36.340286Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f18739ed3f0>
+2025-12-02T15:24:36.400797Z [-] Ready to accept SSH connections
+2025-12-02T15:24:39.288933Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:39.419575Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:39.419601Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:39.419608Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:39.419613Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:39.420323Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:39.422288Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:39.422441Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:39.433928Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:39.434487Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f20cb1793f0>
+2025-12-02T15:24:39.496382Z [-] Ready to accept SSH connections
+2025-12-02T15:24:39.502562Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:24:39.503058Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:24:39.503418Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f20cb1793f0>
+2025-12-02T15:24:39.503693Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:24:39.504194Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:24:45.305638Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:45.472077Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:45.472105Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:45.472112Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:45.472117Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:45.472721Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:45.473670Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:45.473739Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:45.478063Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:45.478494Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fc83b2313f0>
+2025-12-02T15:24:45.541421Z [-] Ready to accept SSH connections
+2025-12-02T15:24:50.953982Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:51.069888Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:51.069915Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:51.069924Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:51.069930Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:51.070547Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:51.071597Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:51.071673Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:51.076827Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:51.077265Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f541a1f13f0>
+2025-12-02T15:24:51.125959Z [-] Ready to accept SSH connections
+2025-12-02T15:24:51.133513Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:24:51.133878Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:24:51.133996Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f541a1f13f0>
+2025-12-02T15:24:51.134114Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:24:51.134255Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:24:56.530331Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:24:56.636533Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:24:56.636558Z [-] Twisted Version 25.5.0
+2025-12-02T15:24:56.636566Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:24:56.636571Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:24:56.637128Z [-] Loaded output engine: jsonlog
+2025-12-02T15:24:56.638075Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:24:56.638148Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:24:56.643181Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:24:56.643962Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fdaf4eb53f0>
+2025-12-02T15:24:56.686745Z [-] Ready to accept SSH connections
+2025-12-02T15:25:02.289209Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:02.481147Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:02.481181Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:02.481194Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:02.481205Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:02.483099Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:02.485110Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:02.485250Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:02.492889Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:02.493736Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7eff18bfd3f0>
+2025-12-02T15:25:02.568622Z [-] Ready to accept SSH connections
+2025-12-02T15:25:02.575759Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:25:02.577309Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:25:02.577565Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7eff18bfd3f0>
+2025-12-02T15:25:02.577794Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:25:02.578014Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:25:08.094615Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:08.275785Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:08.275820Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:08.275834Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:08.275846Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:08.276993Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:08.278846Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:08.278983Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:08.284612Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:08.285607Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f0be86013f0>
+2025-12-02T15:25:08.364082Z [-] Ready to accept SSH connections
+2025-12-02T15:25:13.906507Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:14.101050Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:14.101085Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:14.101093Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:14.101098Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:14.103203Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:14.104861Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:14.105098Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:14.111142Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:14.112105Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fd2dc6453f0>
+2025-12-02T15:25:14.188926Z [-] Ready to accept SSH connections
+2025-12-02T15:25:20.422494Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:20.569446Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:20.569508Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:20.569525Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:20.569537Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:20.571019Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:20.572570Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:20.572785Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:20.578236Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:20.580294Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f3e1459d3f0>
+2025-12-02T15:25:20.637273Z [-] Ready to accept SSH connections
+2025-12-02T15:25:20.640817Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:25:20.641136Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:25:20.641247Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f3e1459d3f0>
+2025-12-02T15:25:20.641361Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:25:20.641494Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:25:26.038611Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:26.213234Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:26.213262Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:26.213269Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:26.213275Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:26.213963Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:26.214780Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:26.214855Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:26.221150Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:26.221672Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f7dbb8e13f0>
+2025-12-02T15:25:26.297368Z [-] Ready to accept SSH connections
+2025-12-02T15:25:31.849941Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:31.998940Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:31.999002Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:31.999017Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:31.999029Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:32.000680Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:32.002384Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:32.002513Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:32.009233Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:32.009907Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fdb328f53f0>
+2025-12-02T15:25:32.090705Z [-] Ready to accept SSH connections
+2025-12-02T15:25:32.093982Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:25:32.094323Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:25:32.094421Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fdb328f53f0>
+2025-12-02T15:25:32.094526Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:25:32.094681Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:25:37.723903Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:37.837326Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:37.837374Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:37.837390Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:37.837403Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:37.838724Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:37.840416Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:37.840562Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:37.846494Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:37.847146Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f201dbc13f0>
+2025-12-02T15:25:37.919039Z [-] Ready to accept SSH connections
+2025-12-02T15:25:37.923543Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:25:37.923943Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:25:37.924050Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f201dbc13f0>
+2025-12-02T15:25:37.924154Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:25:37.924448Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:25:43.538357Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:43.683912Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:43.683939Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:43.683947Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:43.683952Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:43.684701Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:43.685514Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:43.685606Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:43.690563Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:43.691068Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f49ea90d3f0>
+2025-12-02T15:25:43.746117Z [-] Ready to accept SSH connections
+2025-12-02T15:25:49.366697Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:49.520694Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:49.520730Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:49.520745Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:49.520756Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:49.522071Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:49.523442Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:49.523571Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:49.529950Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:49.530714Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f7cbe5093f0>
+2025-12-02T15:25:49.609446Z [-] Ready to accept SSH connections
+2025-12-02T15:25:55.011763Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:25:55.167319Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:25:55.167347Z [-] Twisted Version 25.5.0
+2025-12-02T15:25:55.167355Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:25:55.167360Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:25:55.167984Z [-] Loaded output engine: jsonlog
+2025-12-02T15:25:55.168782Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:25:55.168861Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:25:55.175180Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:25:55.177275Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7ff1e8c153f0>
+2025-12-02T15:25:55.249830Z [-] Ready to accept SSH connections
+2025-12-02T15:26:00.756359Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:00.882668Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:00.882704Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:00.882719Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:00.882730Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:00.883868Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:00.885273Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:00.885409Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:00.896546Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:00.897230Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f2141c253f0>
+2025-12-02T15:26:00.974226Z [-] Ready to accept SSH connections
+2025-12-02T15:26:06.592465Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:06.772508Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:06.772538Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:06.772547Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:06.772553Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:06.773244Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:06.774317Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:06.774396Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:06.779421Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:06.779896Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fb8a15513f0>
+2025-12-02T15:26:06.848274Z [-] Ready to accept SSH connections
+2025-12-02T15:26:12.652033Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:12.839104Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:12.839143Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:12.839158Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:12.839170Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:12.840379Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:12.842055Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:12.842200Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:12.849517Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:12.850366Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f8cb1e553f0>
+2025-12-02T15:26:12.931095Z [-] Ready to accept SSH connections
+2025-12-02T15:26:18.648577Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:18.846428Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:18.846488Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:18.846503Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:18.846515Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:18.848444Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:18.849945Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:18.850101Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:18.855419Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:18.856122Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f6a732a13f0>
+2025-12-02T15:26:18.933547Z [-] Ready to accept SSH connections
+2025-12-02T15:26:24.756998Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:25.005320Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:25.005359Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:25.005374Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:25.005387Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:25.008832Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:25.011574Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:25.011760Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:25.017550Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:25.018309Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f7c961813f0>
+2025-12-02T15:26:25.101911Z [-] Ready to accept SSH connections
+2025-12-02T15:26:25.107720Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:26:25.109567Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:26:25.110195Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f7c961813f0>
+2025-12-02T15:26:25.110683Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:26:25.111371Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:26:30.673069Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:30.866194Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:30.866228Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:30.866242Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:30.866254Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:30.867333Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:30.869014Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:30.869531Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:30.877151Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:30.877801Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fa7c8ded3f0>
+2025-12-02T15:26:30.950778Z [-] Ready to accept SSH connections
+2025-12-02T15:26:30.959273Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:26:30.959985Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:26:30.960193Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fa7c8ded3f0>
+2025-12-02T15:26:30.960430Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:26:30.960669Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:26:36.683584Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:36.859873Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:36.859907Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:36.859921Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:36.859933Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:36.861015Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:36.862464Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:36.862605Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:36.877150Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:36.878000Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f1bb3fad3f0>
+2025-12-02T15:26:36.953820Z [-] Ready to accept SSH connections
+2025-12-02T15:26:42.614583Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:42.768540Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:42.768569Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:42.768577Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:42.768582Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:42.769379Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:42.770140Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:42.770212Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:42.774799Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:42.775269Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f43ef6413f0>
+2025-12-02T15:26:42.822992Z [-] Ready to accept SSH connections
+2025-12-02T15:26:42.826025Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:26:42.826415Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:26:42.826528Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f43ef6413f0>
+2025-12-02T15:26:42.826643Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:26:42.826758Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:26:48.374757Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:48.519779Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:48.519804Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:48.519811Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:48.519815Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:48.520412Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:48.521215Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:48.521290Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:48.527411Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:48.528181Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fc0e54ed3f0>
+2025-12-02T15:26:48.581215Z [-] Ready to accept SSH connections
+2025-12-02T15:26:54.035864Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:54.177536Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:54.177570Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:54.177584Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:54.177596Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:54.178928Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:54.180894Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:54.181101Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:54.187804Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:54.189980Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fab6f46d3f0>
+2025-12-02T15:26:54.260456Z [-] Ready to accept SSH connections
+2025-12-02T15:26:59.704269Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:26:59.858641Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:26:59.858705Z [-] Twisted Version 25.5.0
+2025-12-02T15:26:59.858720Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:26:59.858732Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:26:59.859877Z [-] Loaded output engine: jsonlog
+2025-12-02T15:26:59.861631Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:26:59.861784Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:26:59.867546Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:26:59.869047Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f2f205413f0>
+2025-12-02T15:26:59.945192Z [-] Ready to accept SSH connections
+2025-12-02T15:27:06.468439Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:06.619171Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:06.619207Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:06.619220Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:06.619232Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:06.620390Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:06.621901Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:06.622078Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:06.628382Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:06.629289Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fb369f313f0>
+2025-12-02T15:27:06.716522Z [-] Ready to accept SSH connections
+2025-12-02T15:27:06.721699Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:27:06.722270Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:27:06.722444Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fb369f313f0>
+2025-12-02T15:27:06.722652Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:27:06.723768Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:27:12.292912Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:12.406382Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:12.406409Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:12.406417Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:12.406423Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:12.407098Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:12.407849Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:12.407920Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:12.416237Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:12.416866Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7efffc2753f0>
+2025-12-02T15:27:12.458191Z [-] Ready to accept SSH connections
+2025-12-02T15:27:18.155992Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:18.453991Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:18.454035Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:18.454050Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:18.454062Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:18.455211Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:18.457450Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:18.457680Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:18.467304Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:18.468538Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f232b1393f0>
+2025-12-02T15:27:18.549175Z [-] Ready to accept SSH connections
+2025-12-02T15:27:24.012132Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:24.210339Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:24.210380Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:24.210394Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:24.210407Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:24.211832Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:24.214360Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:24.214536Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:24.222179Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:24.222899Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f496e0bd3f0>
+2025-12-02T15:27:24.304459Z [-] Ready to accept SSH connections
+2025-12-02T15:27:29.812682Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:29.939015Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:29.939043Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:29.939050Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:29.939056Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:29.940043Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:29.941262Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:29.941336Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:29.945286Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:29.945792Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f17c03753f0>
+2025-12-02T15:27:29.989277Z [-] Ready to accept SSH connections
+2025-12-02T15:27:35.523227Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:35.666251Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:35.666281Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:35.666289Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:35.666294Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:35.668236Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:35.669389Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:35.669509Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:35.674093Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:35.674536Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f4565bc13f0>
+2025-12-02T15:27:35.740422Z [-] Ready to accept SSH connections
+2025-12-02T15:27:35.743556Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:27:35.743941Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:27:35.744152Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f4565bc13f0>
+2025-12-02T15:27:35.744419Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:27:35.744560Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:27:41.350905Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:41.473968Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:41.473995Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:41.474002Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:41.474007Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:41.474649Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:41.475531Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:41.475611Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:41.484090Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:41.484673Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f2a99ee13f0>
+2025-12-02T15:27:41.529852Z [-] Ready to accept SSH connections
+2025-12-02T15:27:47.113494Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:47.278819Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:47.278848Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:47.278856Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:47.278861Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:47.279948Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:47.281212Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:47.281333Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:47.285894Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:47.286567Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f4f392f13f0>
+2025-12-02T15:27:47.352004Z [-] Ready to accept SSH connections
+2025-12-02T15:27:52.819033Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:52.988694Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:52.988731Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:52.988746Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:52.988758Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:52.989811Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:52.991373Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:52.991508Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:53.003805Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:53.004549Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f3eede8d3f0>
+2025-12-02T15:27:53.068334Z [-] Ready to accept SSH connections
+2025-12-02T15:27:58.555128Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:27:58.668113Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:27:58.668148Z [-] Twisted Version 25.5.0
+2025-12-02T15:27:58.668162Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:27:58.668173Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:27:58.669323Z [-] Loaded output engine: jsonlog
+2025-12-02T15:27:58.670785Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:27:58.670927Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:27:58.680717Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:27:58.681406Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f478dd913f0>
+2025-12-02T15:27:58.748808Z [-] Ready to accept SSH connections
+2025-12-02T15:27:58.753078Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:27:58.753408Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:27:58.753511Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f478dd913f0>
+2025-12-02T15:27:58.753640Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:27:58.753770Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:28:04.366851Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:04.555719Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:04.555753Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:04.555768Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:04.555779Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:04.556860Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:04.558283Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:04.558420Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:04.565402Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:04.566195Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f1453d853f0>
+2025-12-02T15:28:04.630254Z [-] Ready to accept SSH connections
+2025-12-02T15:28:09.968346Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:10.089062Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:10.089087Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:10.089094Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:10.089098Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:10.089684Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:10.090363Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:10.090431Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:10.096904Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:10.097378Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f7395a813f0>
+2025-12-02T15:28:10.147466Z [-] Ready to accept SSH connections
+2025-12-02T15:28:15.681228Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:15.861107Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:15.861144Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:15.861158Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:15.861169Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:15.862283Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:15.863898Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:15.864104Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:15.870512Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:15.871188Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f583b5d13f0>
+2025-12-02T15:28:15.947510Z [-] Ready to accept SSH connections
+2025-12-02T15:28:15.950738Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:28:15.951313Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:28:15.951499Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f583b5d13f0>
+2025-12-02T15:28:15.951698Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:28:15.951956Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:28:21.457528Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:21.561294Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:21.561331Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:21.561346Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:21.561357Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:21.562488Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:21.563923Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:21.564042Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:21.568906Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:21.569564Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f80f95c53f0>
+2025-12-02T15:28:21.639578Z [-] Ready to accept SSH connections
+2025-12-02T15:28:21.642961Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:28:21.643858Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:28:21.643990Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f80f95c53f0>
+2025-12-02T15:28:21.644097Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:28:21.644322Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:28:26.984047Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:27.099665Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:27.099693Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:27.099701Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:27.099706Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:27.100348Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:27.101130Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:27.101212Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:27.106515Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:27.106981Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f1a42dc93f0>
+2025-12-02T15:28:27.162828Z [-] Ready to accept SSH connections
+2025-12-02T15:28:32.880532Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:33.022163Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:33.022190Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:33.022198Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:33.022228Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:33.022877Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:33.023670Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:33.023747Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:33.035538Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:33.036084Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f41ad51d3f0>
+2025-12-02T15:28:33.090632Z [-] Ready to accept SSH connections
+2025-12-02T15:28:38.759298Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:38.938952Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:38.939002Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:38.939017Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:38.939029Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:38.943456Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:38.945385Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:38.945466Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:38.950575Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:38.951047Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fa679e553f0>
+2025-12-02T15:28:39.015643Z [-] Ready to accept SSH connections
+2025-12-02T15:28:44.758071Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:44.952363Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:44.952439Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:44.952456Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:44.952468Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:44.953721Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:44.955327Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:44.955464Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:44.960611Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:44.961368Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fab8d4593f0>
+2025-12-02T15:28:45.039984Z [-] Ready to accept SSH connections
+2025-12-02T15:28:50.647291Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:50.824851Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:50.824907Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:50.824922Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:50.824934Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:50.826036Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:50.827629Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:50.827747Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:50.839901Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:50.840758Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f09110d93f0>
+2025-12-02T15:28:50.914276Z [-] Ready to accept SSH connections
+2025-12-02T15:28:50.920391Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:28:50.922672Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:28:50.923226Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f09110d93f0>
+2025-12-02T15:28:50.923494Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:28:50.923774Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:28:56.563367Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:28:56.757609Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:28:56.757643Z [-] Twisted Version 25.5.0
+2025-12-02T15:28:56.757658Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:28:56.757670Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:28:56.759036Z [-] Loaded output engine: jsonlog
+2025-12-02T15:28:56.760575Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:28:56.760697Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:28:56.767817Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:28:56.769041Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fe3a3ee13f0>
+2025-12-02T15:28:56.845172Z [-] Ready to accept SSH connections
+2025-12-02T15:29:02.366885Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:02.538405Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:02.538451Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:02.538491Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:02.538506Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:02.539652Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:02.540975Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:02.541092Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:02.549851Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:02.550591Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fbb63f013f0>
+2025-12-02T15:29:02.626649Z [-] Ready to accept SSH connections
+2025-12-02T15:29:08.171478Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:08.352401Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:08.352454Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:08.352471Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:08.352484Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:08.354491Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:08.356394Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:08.356517Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:08.366840Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:08.367522Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f46eb6d53f0>
+2025-12-02T15:29:08.458316Z [-] Ready to accept SSH connections
+2025-12-02T15:29:08.461334Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:29:08.461841Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:29:08.462038Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f46eb6d53f0>
+2025-12-02T15:29:08.462254Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:29:08.462451Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:29:14.149358Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:14.328294Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:14.328330Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:14.328345Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:14.328357Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:14.330324Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:14.332369Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:14.332496Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:14.339422Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:14.339886Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fe6145c53f0>
+2025-12-02T15:29:14.416699Z [-] Ready to accept SSH connections
+2025-12-02T15:29:14.420926Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:29:14.421408Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:29:14.421579Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fe6145c53f0>
+2025-12-02T15:29:14.421769Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:29:14.422177Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:29:20.565131Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:20.795330Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:20.795371Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:20.795459Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:20.795476Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:20.796725Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:20.798161Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:20.798291Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:20.810812Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:20.812512Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f09a0ffd3f0>
+2025-12-02T15:29:20.876093Z [-] Ready to accept SSH connections
+2025-12-02T15:29:26.376887Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:26.567060Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:26.567095Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:26.567109Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:26.567122Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:26.569708Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:26.573886Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:26.574062Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:26.579287Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:26.579777Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f5a9587d3f0>
+2025-12-02T15:29:26.652139Z [-] Ready to accept SSH connections
+2025-12-02T15:29:32.081071Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:32.243619Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:32.243652Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:32.243666Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:32.243678Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:32.244704Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:32.250117Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:32.250263Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:32.257519Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:32.258162Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f730530d3f0>
+2025-12-02T15:29:32.335311Z [-] Ready to accept SSH connections
+2025-12-02T15:29:32.340659Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:29:32.341574Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:29:32.341746Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f730530d3f0>
+2025-12-02T15:29:32.341990Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:29:32.342214Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:29:37.767628Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:37.962825Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:37.962859Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:37.962873Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:37.962885Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:37.964008Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:37.965976Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:37.966115Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:37.971816Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:37.973013Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f73c20ad3f0>
+2025-12-02T15:29:38.039412Z [-] Ready to accept SSH connections
+2025-12-02T15:29:38.043070Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:29:38.043849Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:29:38.044021Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f73c20ad3f0>
+2025-12-02T15:29:38.044233Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:29:38.044437Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:29:43.460070Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:43.576972Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:43.576999Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:43.577006Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:43.577011Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:43.577616Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:43.578398Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:43.578470Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:43.583609Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:43.584222Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7ff5993c13f0>
+2025-12-02T15:29:43.627750Z [-] Ready to accept SSH connections
+2025-12-02T15:29:43.632586Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:29:43.632995Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:29:43.633105Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7ff5993c13f0>
+2025-12-02T15:29:43.633218Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:29:43.633337Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:29:49.145761Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:49.344018Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:49.344052Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:49.344067Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:49.344079Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:49.345266Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:49.347206Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:49.347648Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:49.354593Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:49.356113Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f2cef9893f0>
+2025-12-02T15:29:49.426730Z [-] Ready to accept SSH connections
+2025-12-02T15:29:49.430229Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:29:49.431308Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:29:49.431678Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f2cef9893f0>
+2025-12-02T15:29:49.431970Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:29:49.432276Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:29:55.105358Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:29:55.276595Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:29:55.276633Z [-] Twisted Version 25.5.0
+2025-12-02T15:29:55.276647Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:29:55.276657Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:29:55.278037Z [-] Loaded output engine: jsonlog
+2025-12-02T15:29:55.279451Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:29:55.279588Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:29:55.286659Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:29:55.287809Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f37433893f0>
+2025-12-02T15:29:55.345491Z [-] Ready to accept SSH connections
+2025-12-02T15:29:55.349010Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:29:55.349349Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:29:55.349452Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f37433893f0>
+2025-12-02T15:29:55.349560Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:29:55.349675Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:30:00.814121Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:30:00.950700Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:30:00.950753Z [-] Twisted Version 25.5.0
+2025-12-02T15:30:00.950763Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:30:00.950769Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:30:00.951535Z [-] Loaded output engine: jsonlog
+2025-12-02T15:30:00.953670Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:30:00.954062Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:30:00.961310Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:30:00.962336Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f92832c53f0>
+2025-12-02T15:30:01.038920Z [-] Ready to accept SSH connections
+2025-12-02T15:30:06.681121Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:30:06.796785Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:30:06.796822Z [-] Twisted Version 25.5.0
+2025-12-02T15:30:06.796830Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:30:06.796836Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:30:06.798586Z [-] Loaded output engine: jsonlog
+2025-12-02T15:30:06.799891Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:30:06.799970Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:30:06.806390Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:30:06.806964Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fd4036013f0>
+2025-12-02T15:30:06.854050Z [-] Ready to accept SSH connections
+2025-12-02T15:30:12.301413Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:30:12.438838Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:30:12.438864Z [-] Twisted Version 25.5.0
+2025-12-02T15:30:12.438871Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:30:12.438876Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:30:12.439492Z [-] Loaded output engine: jsonlog
+2025-12-02T15:30:12.440327Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:30:12.440395Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:30:12.446025Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:30:12.446504Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f5beae8d3f0>
+2025-12-02T15:30:12.499520Z [-] Ready to accept SSH connections
+2025-12-02T15:30:12.501771Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:30:12.502170Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:30:12.502292Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f5beae8d3f0>
+2025-12-02T15:30:12.502399Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:30:12.502523Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:30:18.012987Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:30:18.209645Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:30:18.209706Z [-] Twisted Version 25.5.0
+2025-12-02T15:30:18.209722Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:30:18.209734Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:30:18.210950Z [-] Loaded output engine: jsonlog
+2025-12-02T15:30:18.212249Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:30:18.212327Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:30:18.217283Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:30:18.218135Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fedf65013f0>
+2025-12-02T15:30:18.265037Z [-] Ready to accept SSH connections
+2025-12-02T15:30:18.268246Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:30:18.268852Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:30:18.269026Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fedf65013f0>
+2025-12-02T15:30:18.269274Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:30:18.269526Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:30:23.857027Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:30:24.000753Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:30:24.000788Z [-] Twisted Version 25.5.0
+2025-12-02T15:30:24.000802Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:30:24.000813Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:30:24.001898Z [-] Loaded output engine: jsonlog
+2025-12-02T15:30:24.003384Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:30:24.003521Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:30:24.008606Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:30:24.009411Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fd41800d3f0>
+2025-12-02T15:30:24.068819Z [-] Ready to accept SSH connections
+2025-12-02T15:30:24.071827Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:30:24.072381Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:30:24.072677Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fd41800d3f0>
+2025-12-02T15:30:24.072836Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:30:24.072961Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:30:29.549776Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:30:29.700922Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:30:29.700948Z [-] Twisted Version 25.5.0
+2025-12-02T15:30:29.700955Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:30:29.700960Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:30:29.701603Z [-] Loaded output engine: jsonlog
+2025-12-02T15:30:29.702314Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:30:29.702386Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:30:29.707663Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:30:29.708107Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fd0887053f0>
+2025-12-02T15:30:29.769605Z [-] Ready to accept SSH connections
+2025-12-02T15:30:35.419326Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:30:35.526037Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:30:35.526068Z [-] Twisted Version 25.5.0
+2025-12-02T15:30:35.526076Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:30:35.526081Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:30:35.526732Z [-] Loaded output engine: jsonlog
+2025-12-02T15:30:35.527592Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:30:35.527666Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:30:35.532057Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:30:35.533193Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f4f3682d3f0>
+2025-12-02T15:30:35.578271Z [-] Ready to accept SSH connections
+2025-12-02T15:30:35.580906Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:30:35.581343Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:30:35.581447Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f4f3682d3f0>
+2025-12-02T15:30:35.581568Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:30:35.581825Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:47:16.512788Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:47:16.687225Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:47:16.687259Z [-] Twisted Version 25.5.0
+2025-12-02T15:47:16.687274Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:47:16.687286Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:47:16.688348Z [-] Loaded output engine: jsonlog
+2025-12-02T15:47:16.691589Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:47:16.691727Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:47:16.698911Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:47:16.699604Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7ff6d02913f0>
+2025-12-02T15:47:16.776196Z [-] Ready to accept SSH connections
+2025-12-02T15:47:16.781999Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:47:16.782727Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:47:16.782965Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7ff6d02913f0>
+2025-12-02T15:47:16.783227Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:47:16.783489Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:47:17.634729Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:47:17.818622Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:47:17.818656Z [-] Twisted Version 25.5.0
+2025-12-02T15:47:17.818670Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:47:17.818681Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:47:17.819780Z [-] Loaded output engine: jsonlog
+2025-12-02T15:47:17.821451Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:47:17.821632Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:47:17.827272Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:47:17.828217Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f9ead42d3f0>
+2025-12-02T15:47:17.900017Z [-] Ready to accept SSH connections
+2025-12-02T15:47:23.338579Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:47:23.518764Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:47:23.518790Z [-] Twisted Version 25.5.0
+2025-12-02T15:47:23.518798Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:47:23.518803Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:47:23.519367Z [-] Loaded output engine: jsonlog
+2025-12-02T15:47:23.520099Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:47:23.520164Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:47:23.526663Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:47:23.527485Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f58d29f93f0>
+2025-12-02T15:47:23.579712Z [-] Ready to accept SSH connections
+2025-12-02T15:47:23.582744Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:47:23.583035Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:47:23.583186Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f58d29f93f0>
+2025-12-02T15:47:23.583299Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:47:23.583419Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:47:29.095507Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:47:29.258060Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:47:29.258089Z [-] Twisted Version 25.5.0
+2025-12-02T15:47:29.258097Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:47:29.258101Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:47:29.258729Z [-] Loaded output engine: jsonlog
+2025-12-02T15:47:29.259521Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:47:29.259591Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:47:29.266053Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:47:29.266955Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f9f8d4b93f0>
+2025-12-02T15:47:29.318635Z [-] Ready to accept SSH connections
+2025-12-02T15:47:29.321413Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:47:29.321949Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:47:29.322104Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f9f8d4b93f0>
+2025-12-02T15:47:29.322308Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:47:29.322604Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:47:34.854654Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:47:35.018785Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:47:35.018813Z [-] Twisted Version 25.5.0
+2025-12-02T15:47:35.018820Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:47:35.018825Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:47:35.019431Z [-] Loaded output engine: jsonlog
+2025-12-02T15:47:35.020165Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:47:35.020282Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:47:35.026469Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:47:35.027976Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f0bb0a413f0>
+2025-12-02T15:47:35.105478Z [-] Ready to accept SSH connections
+2025-12-02T15:47:40.445381Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:47:40.562228Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:47:40.562257Z [-] Twisted Version 25.5.0
+2025-12-02T15:47:40.562264Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:47:40.562268Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:47:40.562965Z [-] Loaded output engine: jsonlog
+2025-12-02T15:47:40.563704Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:47:40.563780Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:47:40.567927Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:47:40.568377Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fd7c8d393f0>
+2025-12-02T15:47:40.615725Z [-] Ready to accept SSH connections
+2025-12-02T15:47:40.618690Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:47:40.619262Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:47:40.619424Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fd7c8d393f0>
+2025-12-02T15:47:40.619535Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:47:40.619659Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:47:46.040102Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:47:46.212565Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:47:46.212645Z [-] Twisted Version 25.5.0
+2025-12-02T15:47:46.212661Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:47:46.212668Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:47:46.213365Z [-] Loaded output engine: jsonlog
+2025-12-02T15:47:46.214146Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:47:46.214225Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:47:46.222068Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:47:46.222564Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f5d333493f0>
+2025-12-02T15:47:46.277444Z [-] Ready to accept SSH connections
+2025-12-02T15:47:51.801929Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:47:51.914538Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:47:51.914568Z [-] Twisted Version 25.5.0
+2025-12-02T15:47:51.914576Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:47:51.914582Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:47:51.915449Z [-] Loaded output engine: jsonlog
+2025-12-02T15:47:51.916258Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:47:51.916337Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:47:51.920708Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:47:51.921164Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f23c8df13f0>
+2025-12-02T15:47:51.966010Z [-] Ready to accept SSH connections
+2025-12-02T15:47:51.968341Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:47:51.968739Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:47:51.968859Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f23c8df13f0>
+2025-12-02T15:47:51.968969Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:47:51.969093Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:47:57.524846Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:47:57.695277Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:47:57.695313Z [-] Twisted Version 25.5.0
+2025-12-02T15:47:57.695329Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:47:57.695341Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:47:57.697023Z [-] Loaded output engine: jsonlog
+2025-12-02T15:47:57.698587Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:47:57.698711Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:47:57.705433Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:47:57.706843Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f7c956cd3f0>
+2025-12-02T15:47:57.759596Z [-] Ready to accept SSH connections
+2025-12-02T15:47:57.762582Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:47:57.763005Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:47:57.763159Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f7c956cd3f0>
+2025-12-02T15:47:57.763269Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:47:57.763397Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:48:03.346772Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:03.515188Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:03.515224Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:03.515238Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:03.515250Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:03.517926Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:03.519601Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:03.519935Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:03.525126Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:03.525748Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f682985d3f0>
+2025-12-02T15:48:03.598418Z [-] Ready to accept SSH connections
+2025-12-02T15:48:03.602842Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:48:03.603484Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:48:03.603658Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f682985d3f0>
+2025-12-02T15:48:03.603948Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:48:03.604151Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:48:09.203984Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:09.375568Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:09.375601Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:09.375615Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:09.375627Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:09.377081Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:09.379504Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:09.379592Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:09.384519Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:09.385167Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f0e1e8553f0>
+2025-12-02T15:48:09.454627Z [-] Ready to accept SSH connections
+2025-12-02T15:48:15.102727Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:15.246803Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:15.246831Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:15.246839Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:15.246845Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:15.247518Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:15.248269Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:15.248348Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:15.252662Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:15.253265Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f4883ce93f0>
+2025-12-02T15:48:15.302082Z [-] Ready to accept SSH connections
+2025-12-02T15:48:20.734830Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:20.876409Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:20.876440Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:20.876448Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:20.876454Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:20.877092Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:20.877904Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:20.877992Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:20.883372Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:20.884356Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fefac5e93f0>
+2025-12-02T15:48:20.937148Z [-] Ready to accept SSH connections
+2025-12-02T15:48:20.941468Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:48:20.942098Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:48:20.942927Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fefac5e93f0>
+2025-12-02T15:48:20.943109Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:48:20.943258Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:48:26.587132Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:26.749054Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:26.749091Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:26.749105Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:26.749117Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:26.750196Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:26.750956Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:26.751037Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:26.757031Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:26.757839Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f81fcec93f0>
+2025-12-02T15:48:26.837410Z [-] Ready to accept SSH connections
+2025-12-02T15:48:26.840797Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:48:26.841884Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:48:26.842095Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f81fcec93f0>
+2025-12-02T15:48:26.842416Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:48:26.842999Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:48:32.313656Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:32.489977Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:32.490021Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:32.490034Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:32.490046Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:32.492064Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:32.493779Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:32.493943Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:32.499972Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:32.500999Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f3a785013f0>
+2025-12-02T15:48:32.575558Z [-] Ready to accept SSH connections
+2025-12-02T15:48:38.127688Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:38.251523Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:38.251558Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:38.251566Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:38.251571Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:38.252681Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:38.253519Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:38.253598Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:38.257917Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:38.258399Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7ff69cd0d3f0>
+2025-12-02T15:48:38.303446Z [-] Ready to accept SSH connections
+2025-12-02T15:48:38.305609Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:48:38.305938Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:48:38.306040Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7ff69cd0d3f0>
+2025-12-02T15:48:38.306146Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:48:38.306262Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:48:43.802128Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:43.941764Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:43.941791Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:43.941798Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:43.941804Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:43.942456Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:43.943211Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:43.943282Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:43.949902Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:43.950407Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f0af02513f0>
+2025-12-02T15:48:43.999207Z [-] Ready to accept SSH connections
+2025-12-02T15:48:44.001309Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:48:44.001652Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:48:44.001768Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f0af02513f0>
+2025-12-02T15:48:44.001872Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:48:44.001986Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:48:49.530564Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:49.663194Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:49.663222Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:49.663229Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:49.663234Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:49.663832Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:49.665922Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:49.666076Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:49.672203Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:49.673774Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f72238193f0>
+2025-12-02T15:48:49.718849Z [-] Ready to accept SSH connections
+2025-12-02T15:48:49.721000Z [twisted.internet.base#info] Received SIGTERM, shutting down.
+2025-12-02T15:48:49.721826Z [-] (TCP Port 2222 Closed)
+2025-12-02T15:48:49.722158Z [cowrie.ssh.factory.CowrieSSHFactory#info] Stopping factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f72238193f0>
+2025-12-02T15:48:49.722424Z [twisted.internet.base#info] Main loop terminated.
+2025-12-02T15:48:49.722940Z [twisted.scripts._twistd_unix.UnixAppLogger#info] Server Shut Down.
+2025-12-02T15:48:55.381480Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:55.588427Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:55.588457Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:55.588466Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:55.588471Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:55.589171Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:55.589973Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:55.590051Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:55.594395Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:55.594876Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f2dbbce13f0>
+2025-12-02T15:48:55.724111Z [-] Ready to accept SSH connections
+2025-12-02T15:48:55.814983Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T15:48:55.981130Z [-] Removing stale pidfile /home/cowrie/cowrie/var/run/cowrie.pid
+2025-12-02T15:48:55.981408Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T15:48:55.981429Z [-] Twisted Version 25.5.0
+2025-12-02T15:48:55.981436Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T15:48:55.981441Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T15:48:55.984927Z [-] Loaded output engine: jsonlog
+2025-12-02T15:48:55.985807Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T15:48:55.985890Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T15:48:55.990273Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T15:48:55.990735Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f3e94d679d0>
+2025-12-02T15:48:56.036875Z [-] Ready to accept SSH connections
+2025-12-02T15:49:20.225117Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 100.64.242.77:45774 (100.113.245.10:2222) [session: c091acbfcb01]
+2025-12-02T15:49:20.227236Z [HoneyPotSSHTransport,0,100.64.242.77] Remote SSH version: SSH-2.0-OpenSSH_10.0p2 Debian-5
+2025-12-02T15:49:20.234107Z [HoneyPotSSHTransport,0,100.64.242.77] SSH client hassh fingerprint: eeca2460550b9ded084ecf2f70a75356
+2025-12-02T15:49:20.235394Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2025-12-02T15:49:20.235497Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T15:49:20.235727Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T15:49:20.242167Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] NEW KEYS
+2025-12-02T15:49:20.246307Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-userauth'
+2025-12-02T15:49:20.252473Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'none'
+2025-12-02T15:49:26.860042Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T15:49:26.860446Z [HoneyPotSSHTransport,0,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T15:49:26.860734Z [HoneyPotSSHTransport,0,100.64.242.77] login attempt [b'cowrie'/b'cowrie'] failed
+2025-12-02T15:49:27.877457Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T15:49:27.877667Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T15:49:34.585434Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T15:49:34.585780Z [HoneyPotSSHTransport,0,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T15:49:34.585929Z [HoneyPotSSHTransport,0,100.64.242.77] login attempt [b'cowrie'/b'khan'] failed
+2025-12-02T15:49:35.669917Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T15:49:35.670118Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T15:49:40.811253Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' trying auth b'password'
+2025-12-02T15:49:40.811601Z [HoneyPotSSHTransport,0,100.64.242.77] Could not read etc/userdb.txt, default database activated
+2025-12-02T15:49:40.811744Z [HoneyPotSSHTransport,0,100.64.242.77] login attempt [b'cowrie'/b''] failed
+2025-12-02T15:49:41.815011Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'cowrie' failed auth b'password'
+2025-12-02T15:49:41.815218Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] unauthorized login: ()
+2025-12-02T15:49:41.818255Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2025-12-02T15:49:41.818458Z [HoneyPotSSHTransport,0,100.64.242.77] Connection lost after 21.6 seconds
+2025-12-02T16:21:15.590468Z [-] Reading configuration from ['/home/cowrie/cowrie/etc/cowrie.cfg.dist', '/home/cowrie/cowrie/etc/cowrie.cfg']
+2025-12-02T16:21:16.068648Z [-] Python Version 3.10.12 (main, Aug 15 2025, 14:32:43) [GCC 11.4.0]
+2025-12-02T16:21:16.068686Z [-] Twisted Version 25.5.0
+2025-12-02T16:21:16.068695Z [-] Cowrie Version 2.8.2.dev15+g3695868b5
+2025-12-02T16:21:16.068701Z [-] Sensor UUID: ec3bdca6-b278-11f0-9743-ad5486679750
+2025-12-02T16:21:16.073560Z [-] Loaded output engine: jsonlog
+2025-12-02T16:21:16.075868Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 25.5.0 (/home/cowrie/cowrie/cowrie-env/bin/python3 3.10.12) starting up.
+2025-12-02T16:21:16.076009Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2025-12-02T16:21:16.088168Z [-] CowrieSSHFactory starting on 2222
+2025-12-02T16:21:16.089943Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7fc5471897e0>
+2025-12-02T16:21:16.158489Z [-] Ready to accept SSH connections
+2025-12-02T16:27:29.782707Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 100.80.22.20:53042 (100.113.245.10:2222) [session: bf7d87f96395]
+2025-12-02T16:27:29.789032Z [HoneyPotSSHTransport,0,100.80.22.20] Remote SSH version: SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.13
+2025-12-02T16:27:29.804909Z [HoneyPotSSHTransport,0,100.80.22.20] SSH client hassh fingerprint: e1d88fdd485f9c710074daa1fcce80a6
+2025-12-02T16:27:29.807116Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2025-12-02T16:27:29.807252Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T16:27:29.807328Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2025-12-02T16:27:32.548367Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] NEW KEYS
+2025-12-02T16:27:32.552017Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-userauth'
+2025-12-02T16:27:32.559743Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'root' trying auth b'none'
+2025-12-02T16:27:33.645787Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'root' trying auth b'password'
+2025-12-02T16:27:33.646185Z [HoneyPotSSHTransport,0,100.80.22.20] Could not read etc/userdb.txt, default database activated
+2025-12-02T16:27:33.646621Z [HoneyPotSSHTransport,0,100.80.22.20] login attempt [b'root'/b''] succeeded
+2025-12-02T16:27:33.647312Z [HoneyPotSSHTransport,0,100.80.22.20] Initialized emulated server as architecture: linux-x64-lsb
+2025-12-02T16:27:33.647661Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'root' authenticated with b'password'
+2025-12-02T16:27:33.647894Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-connection'
+2025-12-02T16:27:33.654150Z [cowrie.ssh.connection.CowrieSSHConnection#debug] got channel b'session' request
+2025-12-02T16:27:33.654850Z [cowrie.ssh.session.HoneyPotSSHSession#info] channel open
+2025-12-02T16:27:33.655140Z [cowrie.ssh.connection.CowrieSSHConnection#debug] got global b'no-more-sessions@openssh.com' request
+2025-12-02T16:27:33.716929Z [twisted.conch.ssh.session#info] Handling pty request: b'xterm-256color' (46, 104, 0, 0)
+2025-12-02T16:27:33.717370Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,0,100.80.22.20] Terminal Size: 104 46
+2025-12-02T16:27:33.718861Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,0,100.80.22.20] request_env: LANG=en_US.UTF-8
+2025-12-02T16:27:33.719848Z [twisted.conch.ssh.session#info] Getting shell
+2025-12-02T16:27:40.403505Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:27:40.404423Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:27:44.888153Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: su
+2025-12-02T16:27:44.888999Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: su 
+2025-12-02T16:27:52.658181Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: us - cowrie
+2025-12-02T16:27:52.659024Z [HoneyPotSSHTransport,0,100.80.22.20] Command not found: us - cowrie
+2025-12-02T16:28:01.075283Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: sudo apt update
+2025-12-02T16:28:01.076066Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: sudo apt update
+2025-12-02T16:28:19.441392Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd /var
+2025-12-02T16:28:19.442350Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd /var
+2025-12-02T16:28:20.750903Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:28:20.751719Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:28:30.420278Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd local
+2025-12-02T16:28:30.420964Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd local
+2025-12-02T16:28:31.423930Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:28:31.424616Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:28:37.152196Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd ..
+2025-12-02T16:28:37.153425Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd ..
+2025-12-02T16:28:39.902013Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd log
+2025-12-02T16:28:39.903079Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd log
+2025-12-02T16:28:40.691596Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:28:40.692444Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:28:49.900443Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd
+2025-12-02T16:28:49.901174Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd 
+2025-12-02T16:28:53.669169Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd /opt
+2025-12-02T16:28:53.670351Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd /opt
+2025-12-02T16:28:54.498431Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:28:54.499859Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:29:06.177339Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd /home
+2025-12-02T16:29:06.178531Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd /home
+2025-12-02T16:29:07.386831Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:29:07.387489Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:29:11.055169Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd phil
+2025-12-02T16:29:11.055935Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd phil
+2025-12-02T16:29:11.891386Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:29:11.893006Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:29:34.247192Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd
+2025-12-02T16:29:34.247903Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd 
+2025-12-02T16:29:39.619311Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: mkdir hi
+2025-12-02T16:29:39.619947Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: mkdir hi
+2025-12-02T16:29:41.011007Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:29:41.012865Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:29:43.317485Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd hi
+2025-12-02T16:29:43.317884Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd hi
+2025-12-02T16:29:45.518710Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:29:45.519348Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:29:57.022217Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: touch hello
+2025-12-02T16:29:57.022867Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: touch hello
+2025-12-02T16:29:58.640861Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:29:58.641491Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:30:03.605870Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: python hello
+2025-12-02T16:30:03.609272Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: python hello
+2025-12-02T16:30:04.900960Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: ls
+2025-12-02T16:30:04.901831Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: ls 
+2025-12-02T16:30:08.222794Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: cd
+2025-12-02T16:30:08.223521Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: cd 
+2025-12-02T16:30:09.518784Z [HoneyPotSSHTransport,0,100.80.22.20] CMD: exit
+2025-12-02T16:30:09.519811Z [HoneyPotSSHTransport,0,100.80.22.20] Command found: exit 
+2025-12-02T16:30:09.520228Z [twisted.conch.ssh.session#info] exitCode: 0
+2025-12-02T16:30:09.520421Z [cowrie.ssh.connection.CowrieSSHConnection#debug] sending request b'exit-status'
+2025-12-02T16:30:09.521109Z [HoneyPotSSHTransport,0,100.80.22.20] Closing TTY Log: var/lib/cowrie/tty/c226acc90161fa29f8b993abb44da66e8a28af713b89d57e2dc4dedc7f3d1526 after 155.8 seconds
+2025-12-02T16:30:09.522210Z [cowrie.ssh.connection.CowrieSSHConnection#info] sending close 0
+2025-12-02T16:30:09.531724Z [cowrie.ssh.session.HoneyPotSSHSession#info] remote close
+2025-12-02T16:30:09.532080Z [HoneyPotSSHTransport,0,100.80.22.20] Got remote error, code 11 reason: b'disconnected by user'
+2025-12-02T16:30:09.532624Z [HoneyPotSSHTransport,0,100.80.22.20] avatar root logging out
+2025-12-02T16:30:09.532753Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2025-12-02T16:30:09.532834Z [HoneyPotSSHTransport,0,100.80.22.20] Connection lost after 159.7 seconds
